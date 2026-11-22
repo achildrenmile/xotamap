@@ -1,1 +1,1 @@
-{"lat":64.5,"lon":17.75,"programs":["wwff"],"count":1,"references":[{"code":"SMFF-8554","program":"wwff","name":"Svanaträskmyran","coordinates":[17.7885,64.5083]}]}
+{"lat":64.5,"lon":17.75,"programs":["wwff"],"count":3,"references":[{"code":"SMFF-6540","program":"wwff","name":"Anders-Olovsliden","coordinates":[17.92509,64.72717]},{"code":"SMFF-6546","program":"wwff","name":"Svartliden (Lycksele)","coordinates":[17.89614,64.74045]},{"code":"SMFF-8554","program":"wwff","name":"Svanaträskmyran","coordinates":[17.7885,64.5083]}]}

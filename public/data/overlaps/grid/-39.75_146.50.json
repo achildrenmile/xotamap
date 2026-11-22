@@ -1,1 +1,1 @@
-{"lat":-39.75,"lon":146.5,"programs":["pota"],"count":1,"references":[{"code":"AU-6385","program":"pota","name":"Sugarloaf Rock Conservation Area","coordinates":[146.654,-39.5216]}]}
+{"lat":-39.75,"lon":146.5,"programs":["pota","wwff"],"count":2,"references":[{"code":"AU-6385","program":"pota","name":"Sugarloaf Rock Conservation Area","coordinates":[146.654,-39.5216]},{"code":"VKFF-6667","program":"wwff","name":"Sugarloaf Rock Conservation Area","coordinates":[146.65404,-39.52145]}]}

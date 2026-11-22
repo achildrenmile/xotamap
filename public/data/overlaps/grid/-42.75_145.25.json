@@ -1,1 +1,1 @@
-{"lat":-42.75,"lon":145.25,"programs":["pota"],"count":1,"references":[{"code":"AU-6374","program":"pota","name":"Southwest Conservation Area","coordinates":[145.441,-42.6341]}]}
+{"lat":-42.75,"lon":145.25,"programs":["pota","wwff"],"count":2,"references":[{"code":"AU-6374","program":"pota","name":"Southwest Conservation Area","coordinates":[145.441,-42.6341]},{"code":"VKFF-6658","program":"wwff","name":"Southwest Conservation Area","coordinates":[145.44055,-42.63406]}]}

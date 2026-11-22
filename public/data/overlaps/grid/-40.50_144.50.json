@@ -1,1 +1,1 @@
-{"lat":-40.5,"lon":144.5,"programs":["pota"],"count":1,"references":[{"code":"AU-6438","program":"pota","name":"Albatross Island Nature Reserve","coordinates":[144.655,-40.3783]}]}
+{"lat":-40.5,"lon":144.5,"programs":["pota","wwff"],"count":2,"references":[{"code":"AU-6438","program":"pota","name":"Albatross Island Nature Reserve","coordinates":[144.655,-40.3783]},{"code":"VKFF-6783","program":"wwff","name":"Albatross Island Nature Reserve","coordinates":[144.65461,-40.37832]}]}
