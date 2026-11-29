@@ -1,1 +1,1 @@
-{"lat":-23.75,"lon":-47.25,"programs":["sota"],"count":1,"references":[{"code":"PY2/SE-020","program":"sota","name":"PY2/SE-020","coordinates":[-47.1071,-23.6019]}]}
+{"lat":-23.75,"lon":-47.25,"programs":["sota","wwff"],"count":2,"references":[{"code":"PY2/SE-020","program":"sota","name":"PY2/SE-020","coordinates":[-47.1071,-23.6019]},{"code":"PYFF-1213","program":"wwff","name":"Área Prot. Amb. de ITUPARARANGA - SP","coordinates":[-47.20833,-23.6875]}]}
