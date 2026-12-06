@@ -1,1 +1,1 @@
-{"lat":25.25,"lon":55.5,"programs":["wwff"],"count":1,"references":[{"code":"A6FF-0048","program":"wwff","name":"Shnoof Protected Area","coordinates":[55.73882,25.40734]}]}
+{"lat":25.25,"lon":55.5,"programs":["pota","wwff"],"count":2,"references":[{"code":"AE-0021","program":"pota","name":"Sharjah Scout Mission Scientific Reserve","coordinates":[55.575,25.2643]},{"code":"A6FF-0048","program":"wwff","name":"Shnoof Protected Area","coordinates":[55.73882,25.40734]}]}
