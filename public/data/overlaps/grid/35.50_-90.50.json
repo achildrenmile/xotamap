@@ -1,1 +1,1 @@
-{"lat":35.5,"lon":-90.5,"programs":["wwff"],"count":1,"references":[{"code":"KFF-5121","program":"wwff","name":"St. Francis Sunken Lands","coordinates":[-90.43847,35.68944]}]}
+{"lat":35.5,"lon":-90.5,"programs":["pota","wwff"],"count":2,"references":[{"code":"US-13693","program":"pota","name":"St. Francis Sunken Lands Water Trail State Trail","coordinates":[-90.462,35.6027]},{"code":"KFF-5121","program":"wwff","name":"St. Francis Sunken Lands","coordinates":[-90.43847,35.68944]}]}
