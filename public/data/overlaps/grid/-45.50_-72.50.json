@@ -1,1 +1,1 @@
-{"lat":-45.5,"lon":-72.5,"programs":["pota"],"count":1,"references":[{"code":"CL-0079","program":"pota","name":"Rio Simpson National Reserve","coordinates":[-72.3,-45.4667]}]}
+{"lat":-45.5,"lon":-72.5,"programs":["gma","pota"],"count":3,"references":[{"code":"CEM-051","program":"gma","name":"Cerro Dos Orejas","coordinates":[-72.3453048,-45.4259524]},{"code":"CEM-082","program":"gma","name":"Cerro Ferruginoso","coordinates":[-72.2817564,-45.3320862]},{"code":"CL-0079","program":"pota","name":"Rio Simpson National Reserve","coordinates":[-72.3,-45.4667]}]}

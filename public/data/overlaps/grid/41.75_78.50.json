@@ -1,1 +1,1 @@
-{"lat":41.75,"lon":78.5,"programs":["wwff"],"count":1,"references":[{"code":"EXFF-0009","program":"wwff","name":"Sarychat-Ertash","coordinates":[78.53333,41.95]}]}
+{"lat":41.75,"lon":78.5,"programs":["pota","wwff"],"count":2,"references":[{"code":"KG-0022","program":"pota","name":"Sarychat-Ertash State Natural Reserve","coordinates":[78.533,41.95]},{"code":"EXFF-0009","program":"wwff","name":"Sarychat-Ertash","coordinates":[78.53333,41.95]}]}

@@ -1,1 +1,1 @@
-{"lat":41.5,"lon":70.25,"programs":["wwff"],"count":1,"references":[{"code":"EXFF-0012","program":"wwff","name":"Besh-Tash","coordinates":[70.47798,41.59953]}]}
+{"lat":41.5,"lon":70.25,"programs":["pota","wwff"],"count":2,"references":[{"code":"KG-0018","program":"pota","name":"Besh-Aral State Natural Reserve","coordinates":[70.4833,41.6]},{"code":"EXFF-0012","program":"wwff","name":"Besh-Tash","coordinates":[70.47798,41.59953]}]}
